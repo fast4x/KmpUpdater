@@ -1,0 +1,12 @@
+# Demo feed for the KmpUpdater samples.
+# Same idea as RiPlay's updatedVersion/updatedVersionCode.ver and
+# fast4x/CentralUpdates: ONE small file in a repo that points to the newest
+# release. Publish it on raw.githubusercontent.com (or any static HTTP host).
+#
+# Supported syntax:
+#   key/value (recommended) or the legacy one-liner:
+#   999-9.9.9-KmpUpdaterSample
+versionCode=999
+versionName=9.9.9
+product=KmpUpdaterSample
+notes=Demo update entry: replace this file with your own release information.

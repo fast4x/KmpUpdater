@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Check + download. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Needed on API 26+ to launch the APK installer. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application>
+
+        <!--
+            FileProvider owned by the library, with a UNIQUE authority so it can
+            coexist with the FileProvider of the host app (e.g. RiPlay.provider).
+            The authority is "$applicationId.kmpupdater.fileprovider" and the
+            paths file ships with the library, so the host app needs NO config.
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.kmpupdater.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/kmpupdater_file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

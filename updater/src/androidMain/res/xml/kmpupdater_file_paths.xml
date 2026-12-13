@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Primary download folder: getExternalFilesDir(DIRECTORY_DOWNLOADS)/autoupdate -->
+    <external-files-path
+        name="kmpupdater_external_downloads"
+        path="Download/autoupdate/" />
+
+    <!-- Fallback used when external storage is not available. -->
+    <files-path
+        name="kmpupdater_internal"
+        path="autoupdate/" />
+
+    <cache-path
+        name="kmpupdater_cache"
+        path="autoupdate/" />
+
+</paths>

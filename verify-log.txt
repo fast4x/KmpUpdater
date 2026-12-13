@@ -1,0 +1,45 @@
+
+> Configure project :updater
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Task :updater:kmpPartiallyResolvedDependenciesChecker
+> Task :updater:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :updater:compileKotlinJvm UP-TO-DATE
+> Task :updater:compileJvmMainJava NO-SOURCE
+> Task :updater:jvmProcessResources NO-SOURCE
+> Task :updater:processJvmMainResources SKIPPED
+> Task :updater:jvmMainClasses UP-TO-DATE
+> Task :updater:jvmJar UP-TO-DATE
+> Task :updater-compose:checkJvmMainComposeLibrariesCompatibility
+> Task :updater-compose:kmpPartiallyResolvedDependenciesChecker
+> Task :updater-compose:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :updater-compose:convertXmlValueResourcesForCommonMain NO-SOURCE
+> Task :updater-compose:copyNonXmlValueResourcesForCommonMain NO-SOURCE
+> Task :updater-compose:prepareComposeResourcesTaskForCommonMain NO-SOURCE
+> Task :updater-compose:generateResourceAccessorsForCommonMain SKIPPED
+> Task :updater-compose:convertXmlValueResourcesForJvmMain NO-SOURCE
+> Task :updater-compose:copyNonXmlValueResourcesForJvmMain NO-SOURCE
+> Task :updater-compose:prepareComposeResourcesTaskForJvmMain NO-SOURCE
+> Task :updater-compose:generateResourceAccessorsForJvmMain SKIPPED
+> Task :updater-compose:generateActualResourceCollectorsForJvmMain SKIPPED
+> Task :updater-compose:generateComposeResClass SKIPPED
+> Task :updater-compose:generateExpectResourceCollectorsForCommonMain SKIPPED
+> Task :updater:androidPreBuild UP-TO-DATE
+> Task :updater:preAndroidMainBuild UP-TO-DATE
+> Task :updater:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :updater:packageAndroidMainResources UP-TO-DATE
+> Task :updater:parseAndroidMainLocalResources UP-TO-DATE
+> Task :updater:generateAndroidMainRFile UP-TO-DATE
+> Task :updater:compileAndroidMain UP-TO-DATE
+> Task :updater:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :updater-compose:convertXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :updater-compose:copyNonXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :updater-compose:prepareComposeResourcesTaskForAndroidMain NO-SOURCE
+> Task :updater-compose:generateResourceAccessorsForAndroidMain SKIPPED
+> Task :updater-compose:generateActualResourceCollectorsForAndroidMain SKIPPED
+> Task :updater-compose:compileKotlinJvm
+> Task :updater-compose:compileAndroidMain
+
+BUILD SUCCESSFUL in 5s
+13 actionable tasks: 5 executed, 8 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.4.1/userguide/configuration_cache_enabling.html
